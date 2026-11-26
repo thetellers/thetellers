@@ -7,7 +7,8 @@
 ⓘ  docks / rb area / hangouts 
 </p> 
 <p align="left">
-${\textsf{\color{#B50000} ◈ c*h freely <ins>unless</ins> stated otherwise }}$
+◈ c*h freely <ins>unless</ins> stated otherwise }}
+ spam acc, I DO NOT CHECK WHO I FOLLOW. 
 </p>
 
 <div align="center" max-width="200px">
