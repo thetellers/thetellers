@@ -15,7 +15,7 @@
     <img width="150" height="150" alt="0" src="https://github.com/thetellers/thetellers/blob/main/animation.gif" align="left">
     <br><br>
   <div align="center"> 
-    <ins> page is wip </ins> <br>  spam acc, I DO NOT CHECK WHO I FOLLOW. <br> follow <a href="https://github.com/n2vein3" target="_blank">@n2vein3</a> / <a href="https://github.com/freelance-surgeon" target="_blank">@freelance-surgeon</a>
+    spam acc, I DO NOT CHECK WHO I FOLLOW. <br> <ins> page is wip </ins> <br>  follow <a href="https://github.com/n2vein3" target="_blank">@n2vein3</a> / <a href="https://github.com/freelance-surgeon" target="_blank">@freelance-surgeon</a>
     <br><br><br><br>
     
   </div>
