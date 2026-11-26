@@ -7,7 +7,7 @@
 ⓘ  docks / rb area / hangouts 
 </p> 
 <p align="left">
-◈ c*h freely <ins>unless</ins> stated otherwise }}
+◈ c*h freely <ins>unless</ins> stated otherwise </br>
  spam acc, I DO NOT CHECK WHO I FOLLOW. 
 </p>
 
@@ -17,8 +17,6 @@
     <img width="150" height="150" alt="0" src="https://github.com/thetellers/thetellers/blob/main/studio-transparent.gif>
     <br><br>
   <div align="center"> 
-    <ins>crowd</ins>+<ins>cover</ins> discomfort <br>
-    <br>
     <ins> page is wip </ins>
     <br><br><br><br>
     
